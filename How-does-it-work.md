@@ -17,7 +17,7 @@
   * 1. `Router.run` 2. `chargeStores` with timeout 3. `React.render`
 * Prerendering
   * `config/prerender.jsx`
-  * 1. `Router.run` 2. `chargeStores 3. `React.renderToString` 4. generate HTML
+  * 1. `Router.run` 2. `chargeStores` 3. `React.renderToString` 4. generate HTML
 
 ## Stylesheets
 
